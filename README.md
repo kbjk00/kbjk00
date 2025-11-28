@@ -1,4 +1,16 @@
-## Hi there 👋
+## Nice to meet you! 👋
+I am kbjk00, a college student whose major is CyberSecurity.
+
+I mostly use Python.
+
+I am interested in Web Hacking and Reversing.
+
+This is my profile where I'll be uploading some projects and somethings I want to do.
+
+---
+## A Bit About me
+- ☕ & 🍵 I am coffee and tea person. (especially I like espresso and green tea.)
+- 🎵 I like Jazz.
 
 <!--
 **kbjk00/kbjk00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
