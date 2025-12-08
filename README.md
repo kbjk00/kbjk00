@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=rounded&color=gradient&height=200&section=header&text=Good%20to%20see%20you%20%F0%9F%A4%97)
+# Good to see you!
 
 ## 👀 About me
 I am kbjk00, a college student whose major is CyberSecurity.
@@ -19,9 +19,6 @@ This is my profile where I'll be uploading some projects and somethings I want t
 - 🎵 I like Jazz.
 
 ---
-## Github Stats
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=kbjk00)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kbjk00)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--
 **kbjk00/kbjk00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
